@@ -1,0 +1,15 @@
+GET http://localhost:5011/games
+
+###
+GET http://localhost:5011/games/6
+
+###
+POST  http://localhost:5011/games
+Content-Type: application/json
+
+{
+    "name": "Minecraft",
+    "genre": "Kids and Family",
+    "price":  19.99,
+    "realeaseDate": "2011-11-18"
+}
