@@ -1,7 +1,7 @@
 GET http://localhost:5011/games
 
 ###
-GET http://localhost:5011/games/6
+GET http://localhost:5011/games/10
 
 ###
 POST  http://localhost:5011/games
@@ -13,3 +13,17 @@ Content-Type: application/json
     "price":  19.99,
     "realeaseDate": "2011-11-18"
 }
+
+###
+PUT http://localhost:5011/games/1
+Content-Type: application/json
+
+ {
+    "name": "Elden Ring DLC",
+    "genre": "Action RPG",
+    "price": 9.99,
+    "releaseDate": "2022-02-25"
+ }
+
+###
+DELETE http://localhost:5011/games/2
