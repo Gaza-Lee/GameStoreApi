@@ -1,17 +1,17 @@
 GET http://localhost:5011/games
 
 ###
-GET http://localhost:5011/games/10
+GET http://localhost:5011/games/1
 
 ###
 POST  http://localhost:5011/games
 Content-Type: application/json
 
 {
-    "name": "Minecraft",
-    "genre": "Kids and Family",
-    "price":  19.99,
-    "realeaseDate": "2011-11-18"
+    "name": "God of War: Ragnarok",
+    "genreId": 3,
+    "price":  64.99,
+    "realeaseDate": "2025-11-19"
 }
 
 ###
@@ -19,11 +19,11 @@ PUT http://localhost:5011/games/1
 Content-Type: application/json
 
  {
-    "name": "Elden Ring DLC",
-    "genre": "Action RPG",
-    "price": 9.99,
-    "releaseDate": "2022-02-25"
+    "name": "BioMutant",
+    "genreId": 3,
+    "price": 59.99,
+    "releaseDate": "2023-02-25"
  }
 
 ###
-DELETE http://localhost:5011/games/2
+DELETE http://localhost:5011/games/4
