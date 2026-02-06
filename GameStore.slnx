@@ -1,3 +1,7 @@
 <Solution>
   <Project Path="GameStore.Api/GameStore.Api.csproj" />
+  <Project Path="gamestore.frontend/gamestore.frontend.esproj">
+    <Build />
+    <Deploy />
+  </Project>
 </Solution>
